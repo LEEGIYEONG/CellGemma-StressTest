@@ -30,6 +30,10 @@ def analyze(source,output):
                 rows.append(dict(seed=seed,budget=budget,metric=m['metric'],model=m['model_mean'],baseline=m['baseline_mean'],
                     difference=m['model_minus_baseline'],terminated=sum(x['terminated'] for x in d),conditions=4,compounds=2))
     aggregate=[];paired=[]
+    for metric in summaries[(plan['seeds'][0],plan['budgets'][0])]:
+        baselines=[m[metric]['baseline_mean'] for m in summaries.values()]
+        if not np.allclose(baselines,baselines[0],rtol=0,atol=1e-12):
+            raise ValueError('Baseline changed across the fixed input grid')
     for budget in plan['budgets']:
         for metric in summaries[(plan['seeds'][0],budget)]:
             selected=[r for r in rows if r['budget']==budget and r['metric']==metric]

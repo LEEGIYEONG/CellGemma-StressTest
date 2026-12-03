@@ -24,7 +24,11 @@ def verify(source,bundle_dir,tokenizer_path,decoder_dir,output):
     b=load_bundle(bundle_dir);prior=fit_mean_shift(b)
     if bundle_hashes(b)!=plan['bundle_hashes'] or array_digest(prior)!=plan['prior_sha256']:raise ValueError('Frozen inputs changed')
     for name,digest in plan['historical_release_manifest_sha256'].items():
-        if hashlib.sha256((Path('results')/name/'SHA256.json').read_bytes()).hexdigest()!=digest:raise ValueError('Historical release changed')
+        release=Path('results')/name;manifest=release/'SHA256.json'
+        if hashlib.sha256(manifest.read_bytes()).hexdigest()!=digest:raise ValueError('Historical release changed')
+        for filename,expected_hash in json.loads(manifest.read_text()).items():
+            if Path(filename).name!=filename or hashlib.sha256((release/filename).read_bytes()).hexdigest()!=expected_hash:
+                raise ValueError('Historical artifact changed')
     for name,digest in runtime['decoder_sha256'].items():
         if hashlib.sha256((decoder_dir/name).read_bytes()).hexdigest()!=digest:raise ValueError('Decoder mismatch')
     if runtime['parameter_dtypes']!={'torch.bfloat16':7730531328} or any(str(v) in {'cpu','disk'} for v in runtime['device_map'].values()):
