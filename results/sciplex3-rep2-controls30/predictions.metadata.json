@@ -1,0 +1,27 @@
+{
+  "model_id": "google/cellgemma-e4b",
+  "model_revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "decoder_id": "sciplex",
+  "decoder_revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "assay_compatibility": "Same released sciplex decoder and depth1063 k10 processing; population-mean inputs and frozen gene intersection remain approximations",
+  "prediction_origin": "cellgemma",
+  "prior_sha256": "65ac4b4e8ff85ac0f1b4372734c09c6d11391f8d6ae89db0480a1643d1b0feef",
+  "input_hashes": {
+    "manifest.json": "7774cde1632f1f8bcc6733c2ab4ca4809a0bd06ec70040e272391a8950dc640c",
+    "compounds.csv": "a968b093f9cc0612aa3e5165c69e6581d02dd042bdc24f35a15d6ab1b4d83562",
+    "conditions.csv": "1b486865cf8c4ea1ccbd47cd8c74091c4d1851908de0a66c40a49e9e6db4469e",
+    "profiles.csv": "6057d4a75f396f57e8b28d8ec1ef9983128e8656e63ce0f42103a852c7b61025",
+    "expression.npz": "e69e00cf953522648693084cfc64621f48aa25f5a5d930f254f0b6b970c473af",
+    "pathways.csv": "2990a945a043048d2fe08737cb25d1f4ad2fb38295be58710a4732fa1047c510"
+  },
+  "duplicate_policy": "official-last",
+  "max_new_tokens": 2048,
+  "truncated_samples": 2,
+  "n_predictions": 4,
+  "discarded_output_tokens": 26,
+  "native_bf16": false,
+  "seed": 42,
+  "attention_implementation": "eager",
+  "temperature": 0.7,
+  "experimental_protocol": "Budgeted condition-mean pilot, not benchmark replication"
+}

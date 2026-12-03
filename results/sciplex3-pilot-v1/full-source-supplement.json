@@ -1,0 +1,14 @@
+{
+  "full_source": {
+    "source": "https://zenodo.org/api/records/7041849/files/SrivatsanTrapnell2020_sciplex3.h5ad/content",
+    "bytes": 2456030368,
+    "published_md5": "d1f51b9f8de35ca07638132539da9a99",
+    "observed_md5": "d1f51b9f8de35ca07638132539da9a99",
+    "full_file_md5_verified": true,
+    "sha256": "bde2420ce24c8aad00d4b0fcbeb0351334e7cd6945d06030ce47be6bcc63b35f"
+  },
+  "initial_used_range_count": 701,
+  "initial_used_bytes": 734268576,
+  "all_initial_range_hashes_match_publisher_verified_full_source": true,
+  "original_study_bundle_modified": false
+}

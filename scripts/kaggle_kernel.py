@@ -30,7 +30,7 @@ def redact_error(text: str) -> str:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["authenticate", "push", "status", "output", "pull", "info"])
+    parser.add_argument("action", choices=["authenticate", "push", "status", "output", "pull", "info", "quota"])
     parser.add_argument("--credentials", type=Path, required=True)
     parser.add_argument("--folder", type=Path, required=True)
     parser.add_argument("--slug", default="cellgemma-stresstest-bf16-companion")
@@ -94,6 +94,16 @@ def main():
                       "error": getattr(response, "error", None), "is_private": True,
                       "enable_gpu": args.gpu, "enable_internet": args.internet}
             receipt_path.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+            print(json.dumps(result))
+        elif args.action == "quota":
+            from kagglesdk.kernels.types.kernels_api_service import ApiGetAcceleratorQuotaStatisticsRequest
+            with api.build_kaggle_client() as client:
+                response=client.kernels.kernels_api_client.get_accelerator_quota_statistics(ApiGetAcceleratorQuotaStatisticsRequest())
+            q=response.gpu_quota
+            hours=lambda value:value.total_seconds()/3600 if value is not None else None
+            result=dict(gpu_hours_total=hours(q.total_time_allowed),gpu_hours_used=hours(q.time_used),
+                        gpu_hours_reserved=hours(q.time_reserved),refresh_time=str(response.quota_refresh_time))
+            (args.folder/'quota.json').write_text(json.dumps(result,indent=2)+'\n')
             print(json.dumps(result))
         elif args.action == "info":
             from kagglesdk.kernels.types.kernels_api_service import ApiGetKernelRequest

@@ -1,0 +1,37 @@
+{
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "devices": [
+    {
+      "index": 0,
+      "name": "Tesla T4",
+      "capability": "7.5",
+      "native_bf16": false,
+      "ops_pass": true,
+      "output_dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "free_gib": 14.41485595703125,
+      "total_gib": 14.56219482421875
+    },
+    {
+      "index": 1,
+      "name": "Tesla T4",
+      "capability": "7.5",
+      "native_bf16": false,
+      "ops_pass": true,
+      "output_dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "free_gib": 14.41485595703125,
+      "total_gib": 14.56219482421875
+    }
+  ],
+  "all_required_ops_pass": true,
+  "precision": "torch.bfloat16",
+  "native_bf16": false
+}

@@ -14,3 +14,5 @@ jobs:
       - run: python scripts/validate_notebook.py
       - run: python scripts/run_notebook_check.py
       - run: python scripts/verify_published_pilot.py --output runs/published-pilot-check
+      - run: python scripts/verify_published_pilot.py --source results/sciplex3-rep2-controls30 --output runs/published-rep2-c30-check
+      - run: python scripts/verify_published_pilot.py --source results/sciplex3-rep2-controls240 --output runs/published-rep2-c240-check

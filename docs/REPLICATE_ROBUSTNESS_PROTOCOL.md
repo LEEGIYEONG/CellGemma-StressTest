@@ -8,6 +8,8 @@ Retain the original eight train compounds, 16 train conditions, their expression
 
 Use only original A549 **rep2**, 24h, for new test measurements and controls. Metadata shows both 0.1-uM treatments on plate35 and both 10-uM treatments on plate36. Vehicle controls must match these plates. No rep2 target outcome enters the training prior or split/feature selection.
 
+The [original study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7289078/) describes duplicate treatments randomized across replicate culture plates, with biological replication in Figure3. This supports a held-out source-replicate check; clustered cells and microbulks are still not additional independently treated wells.
+
 ## Two dependent arms
 
 Choose 90 treated source cells per test condition without replacement using SHA-256 order with the fixed prefix `CellGemma-rep2-v1-seed20261203`, condition ID and source row. There are at least 96 eligible cells in each condition. Both arms use exactly these same 360 treated cells and the same nine balanced k10 microbulk targets per condition.

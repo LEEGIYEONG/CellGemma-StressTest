@@ -59,12 +59,12 @@ def make_plan():
     print('FROZEN',json.dumps({k:v for k,v in plan.items() if k not in ['source_rows','training_bundle_hashes']}),flush=True)
 
 
-def read_counts(b,rows):
-    cache=ROOT/'rep2-selected-counts.npz'
+def read_counts(b,rows,cache_name='rep2-selected-counts.npz',audit_name='rep2-range-audit.json'):
+    cache=ROOT/cache_name
     if cache.exists():
         with np.load(cache,allow_pickle=False) as data:
             if data['source_rows'].tolist()!=rows or data['genes'].tolist()!=b.genes:raise ValueError('Selected-count cache mismatch')
-            return data['counts'].astype(float),json.loads((ROOT/'rep2-range-audit.json').read_text())
+            return data['counts'].astype(float),json.loads((ROOT/audit_name).read_text())
     var=pd.read_csv(ROOT/'original-var.csv',keep_default_na=False)
     h=pd.read_csv(ROOT/'hgnc_complete_set.txt',sep='\t',dtype=str,keep_default_na=False)
     h=h[(h.status=='Approved')&(h.locus_group=='protein-coding gene')&(h.ensembl_gene_id!='')]
@@ -91,7 +91,7 @@ def read_counts(b,rows):
     np.savez_compressed(cache,genes=np.array(b.genes),source_rows=np.array(rows),counts=counts.astype(np.uint32))
     audit=(dict(full_source=json.loads((ROOT/'full-source-verification.json').read_text()),range_sha256={})
            if full_source.exists() else json.loads((ROOT/'original-ranges/range-audit.json').read_text()))
-    write_json(ROOT/'rep2-range-audit.json',audit)
+    write_json(ROOT/audit_name,audit)
     return counts,audit
 
 
@@ -110,7 +110,7 @@ def build():
         output=ROOT/f'rep2-controls{amount}-bundle'
         if output.exists():raise ValueError('Study output already exists; choose a new protocol version')
         control_means={};control_lineage={}
-        for plate in set(plan['condition_plates'].values()):
+        for plate in sorted(set(plan['condition_plates'].values())):
             source=members['CONTROL_'+plate][:amount]
             values,labels=microbulks(counts[[index[i] for i in source]])
             control_means[plate]=values.mean(0);control_lineage[plate]=dict(source_rows=source,cluster_labels=labels.tolist())

@@ -42,6 +42,8 @@ Same-sign repeated occurrences were 2, 10, 21 and 3. No cross-sign conflicts wer
 
 The downloaded prediction sidecar matches all six local bundle hashes and the local study-train-only prior hash. Source mapping files and cached original byte ranges match their recorded SHA-256 values. The complete original source MD5 remains unverified because only selected ranges were downloaded.
 
+**Later source-integrity supplement:** the follow-up completed the original file and verified publisher MD5 `d1f51b9f8de35ca07638132539da9a99`, with SHA-256 `bde2420ce24c8aad00d4b0fcbeb0351334e7cd6945d06030ce47be6bcc63b35f`. All 701 source ranges used in the initial pilot (734,268,576 bytes) match this whole-file-verified source. This strengthens the initial provenance without altering its frozen bundle, input hashes or predictions. See `results/sciplex3-pilot-v1/full-source-supplement.json`.
+
 Local reevaluation agrees with remote metric aggregates to a maximum absolute difference of **6.66e-16**. Independent NumPy Pearson/RMSE recomputation agrees with the evaluator. CPU reconstruction of each raw GPU sequence using the fixed-revision decoder differs from the saved predictions by at most **4.62e-7** (declared tolerance 1e-6), consistent with numerical implementation differences. Bitwise numerical identity is not claimed.
 
 Local verification files:
@@ -50,6 +52,7 @@ Local verification files:
 - `runs/measured-pilot-verified/independent-verification.json` with numerical tolerances, differences and hashes.
 - `runs/measured-pilot-verified/measured_accuracy.png` and `.svg`.
 - Original remote outputs, logs, raw response journal and prediction arrays under `runs/kaggle-measured-pilot-v3/downloaded-output/`.
+- Explicit version4 output under `runs/kaggle-measured-pilot-pinned-v4/downloaded-output/` has matching prediction/journal/summary hashes. Server `last_run_time` metadata is inconsistent with the client/UI chronology; it is retained verbatim and is not used to establish experiment order or independence.
 
 ## Limits and next study decisions
 

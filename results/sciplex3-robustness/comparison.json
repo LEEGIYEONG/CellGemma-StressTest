@@ -1,0 +1,183 @@
+{
+  "protocols": [
+    "rep1 pooled controls30",
+    "rep2 plate controls30",
+    "rep2 plate controls240"
+  ],
+  "frozen_prior_sha256": "65ac4b4e8ff85ac0f1b4372734c09c6d11391f8d6ae89db0480a1643d1b0feef",
+  "model_revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "summary": [
+    {
+      "protocol": "rep1 pooled controls30",
+      "metric": "pearson_delta",
+      "model": 0.6721286785004956,
+      "mean_shift": 0.6768359507816817,
+      "model_minus_baseline": -0.004707272281186059,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 0,
+      "discarded_tokens": 13
+    },
+    {
+      "protocol": "rep1 pooled controls30",
+      "metric": "rmse_delta",
+      "model": 0.04542308021251061,
+      "mean_shift": 0.045107882529654475,
+      "model_minus_baseline": 0.000315197682856129,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 0,
+      "discarded_tokens": 13
+    },
+    {
+      "protocol": "rep1 pooled controls30",
+      "metric": "pathway_spearman",
+      "model": 0.5717935475759951,
+      "mean_shift": 0.5831304274258104,
+      "model_minus_baseline": -0.011336879849815351,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 0,
+      "discarded_tokens": 13
+    },
+    {
+      "protocol": "rep1 pooled controls30",
+      "metric": "pathway_direction_match",
+      "model": 0.6930628272251309,
+      "mean_shift": 0.6930628272251309,
+      "model_minus_baseline": 5.551115123125783e-17,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 0,
+      "discarded_tokens": 13
+    },
+    {
+      "protocol": "rep1 pooled controls30",
+      "metric": "pathway_rmse",
+      "model": 0.00940979873530096,
+      "mean_shift": 0.009316486632886204,
+      "model_minus_baseline": 9.33121024147554e-05,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 0,
+      "discarded_tokens": 13
+    },
+    {
+      "protocol": "rep2 plate controls30",
+      "metric": "pearson_delta",
+      "model": 0.09660118418777969,
+      "mean_shift": 0.08660196356586224,
+      "model_minus_baseline": 0.009999220621917444,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 26
+    },
+    {
+      "protocol": "rep2 plate controls30",
+      "metric": "rmse_delta",
+      "model": 0.05855094875177939,
+      "mean_shift": 0.05780001475754161,
+      "model_minus_baseline": 0.0007509339942377811,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 26
+    },
+    {
+      "protocol": "rep2 plate controls30",
+      "metric": "pathway_spearman",
+      "model": 0.04925524983717118,
+      "mean_shift": 0.045474531805897916,
+      "model_minus_baseline": 0.003780718031273259,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 26
+    },
+    {
+      "protocol": "rep2 plate controls30",
+      "metric": "pathway_direction_match",
+      "model": 0.4764397905759163,
+      "mean_shift": 0.47709424083769636,
+      "model_minus_baseline": -0.000654450261780043,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 26
+    },
+    {
+      "protocol": "rep2 plate controls30",
+      "metric": "pathway_rmse",
+      "model": 0.013350838215936488,
+      "mean_shift": 0.013250338114567927,
+      "model_minus_baseline": 0.00010050010136856014,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 26
+    },
+    {
+      "protocol": "rep2 plate controls240",
+      "metric": "pearson_delta",
+      "model": 0.0490366101091109,
+      "mean_shift": 0.04304745310916282,
+      "model_minus_baseline": 0.005989156999948082,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 24
+    },
+    {
+      "protocol": "rep2 plate controls240",
+      "metric": "rmse_delta",
+      "model": 0.04850362699696607,
+      "mean_shift": 0.04741492807171656,
+      "model_minus_baseline": 0.0010886989252495184,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 24
+    },
+    {
+      "protocol": "rep2 plate controls240",
+      "metric": "pathway_spearman",
+      "model": 0.03318425162406351,
+      "mean_shift": 0.027112251304595016,
+      "model_minus_baseline": 0.006072000319468491,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 24
+    },
+    {
+      "protocol": "rep2 plate controls240",
+      "metric": "pathway_direction_match",
+      "model": 0.4945015871707137,
+      "mean_shift": 0.4958156408459414,
+      "model_minus_baseline": -0.0013140536752277165,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 24
+    },
+    {
+      "protocol": "rep2 plate controls240",
+      "metric": "pathway_rmse",
+      "model": 0.010653438254309647,
+      "mean_shift": 0.010337249250306074,
+      "model_minus_baseline": 0.0003161890040035732,
+      "n_compounds": 2,
+      "n_conditions": 4,
+      "truncated_predictions": 2,
+      "discarded_tokens": 24
+    }
+  ],
+  "limitations": [
+    "Two compounds only; do not claim population-level superiority or independent OOD.",
+    "Rep2 arms have identical treated profiles and nested controls; they are dependent sensitivity conditions.",
+    "Rep1-to-rep2 differences combine replicate, plate matching and treated-cell sampling changes.",
+    "One stochastic generation per condition; generation variability is unresolved.",
+    "Capped outputs are fixed-budget predictions, not verified complete response sequences."
+  ]
+}

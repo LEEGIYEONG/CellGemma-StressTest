@@ -1,0 +1,285 @@
+{
+  "source_row_overlap_between_rep1_and_rep2": 0,
+  "well_key": "source replicate | plate annotation | well label",
+  "groups": [
+    {
+      "protocol": "rep1",
+      "source_group": "CONTROL",
+      "n_cells": 30,
+      "n_source_well_keys": 14,
+      "source_well_cell_counts": {
+        "rep1|plate12|plate6_G11": 4,
+        "rep1|plate15|plate9_D4": 3,
+        "rep1|plate13|plate7_D6": 3,
+        "rep1|plate14|plate8_D6": 3,
+        "rep1|plate13|plate7_D12": 3,
+        "rep1|plate12|plate6_G5": 2,
+        "rep1|plate16|plate10_D10": 2,
+        "rep1|plate14|plate8_D12": 2,
+        "rep1|plate11|plate5_G5": 2,
+        "rep1|plate10|plate4_C12": 2,
+        "rep1|plate15|plate9_D10": 1,
+        "rep1|plate9|plate3_C12": 1,
+        "rep1|plate10|plate4_C6": 1,
+        "rep1|plate9|plate3_C6": 1
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D00_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate14|plate8_G2": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D00_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate13|plate7_G2": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D01_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate12|plate6_H4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D01_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate11|plate5_H4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D02_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate16|plate10_C4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D02_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate15|plate9_C4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D03_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate10|plate4_D3": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D03_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate9|plate3_D3": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D04_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate16|plate10_A4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D04_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate15|plate9_A4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D05_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate12|plate6_D2": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D05_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate11|plate5_D2": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D06_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate16|plate10_E5": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D06_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate15|plate9_E5": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D07_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate14|plate8_D4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D07_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate13|plate7_D4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D08_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate12|plate6_A6": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D08_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate11|plate5_A6": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D09_100nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate12|plate6_B4": 30
+      }
+    },
+    {
+      "protocol": "rep1",
+      "source_group": "D09_10000nM",
+      "n_cells": 30,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep1|plate11|plate5_B4": 30
+      }
+    },
+    {
+      "protocol": "rep2_C240",
+      "source_group": "D08_100nM",
+      "n_cells": 90,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep2|plate35|plate5_A12": 90
+      }
+    },
+    {
+      "protocol": "rep2_C240",
+      "source_group": "CONTROL_plate35",
+      "n_cells": 240,
+      "n_source_well_keys": 2,
+      "source_well_cell_counts": {
+        "rep2|plate35|plate5_G5": 125,
+        "rep2|plate35|plate5_G11": 115
+      }
+    },
+    {
+      "protocol": "rep2_C240",
+      "source_group": "D08_10000nM",
+      "n_cells": 90,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep2|plate36|plate6_A12": 90
+      }
+    },
+    {
+      "protocol": "rep2_C240",
+      "source_group": "CONTROL_plate36",
+      "n_cells": 240,
+      "n_source_well_keys": 2,
+      "source_well_cell_counts": {
+        "rep2|plate36|plate6_G5": 123,
+        "rep2|plate36|plate6_G11": 117
+      }
+    },
+    {
+      "protocol": "rep2_C240",
+      "source_group": "D09_100nM",
+      "n_cells": 90,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep2|plate35|plate5_B10": 90
+      }
+    },
+    {
+      "protocol": "rep2_C240",
+      "source_group": "D09_10000nM",
+      "n_cells": 90,
+      "n_source_well_keys": 1,
+      "source_well_cell_counts": {
+        "rep2|plate36|plate6_B10": 90
+      }
+    },
+    {
+      "protocol": "rep2_C30",
+      "source_group": "CONTROL_plate35",
+      "n_cells": 30,
+      "n_source_well_keys": 2,
+      "source_well_cell_counts": {
+        "rep2|plate35|plate5_G5": 17,
+        "rep2|plate35|plate5_G11": 13
+      }
+    },
+    {
+      "protocol": "rep2_C30",
+      "source_group": "CONTROL_plate36",
+      "n_cells": 30,
+      "n_source_well_keys": 2,
+      "source_well_cell_counts": {
+        "rep2|plate36|plate6_G5": 16,
+        "rep2|plate36|plate6_G11": 14
+      }
+    }
+  ],
+  "interpretation": "Metadata lineage audit only; microbulks and cells are not additional independently treated wells. Control sampling changes finite-cell and well-mixture composition."
+}
