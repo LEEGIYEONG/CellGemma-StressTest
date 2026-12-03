@@ -13,3 +13,7 @@ python scripts/verify_published_pilot.py --output runs/published-pilot-check
 ```
 
 Original source-file checksum was not fully verified at initial pilot execution; selected byte ranges and mapping files were hash-audited. Any later whole-source verification is supplementary and does not alter this fixed bundle.
+
+## Later whole-source validation
+
+The complete original source now matches its published MD5. All 701 originally used byte ranges match that verified full source. See full-source-supplement.json. This supplementary check changes neither the study bundle nor the saved predictions.

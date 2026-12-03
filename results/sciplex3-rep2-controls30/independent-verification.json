@@ -1,0 +1,59 @@
+{
+  "status": "verified_within_numerical_tolerances",
+  "cpu_reconstruction_max_abs_errors": [
+    2.384185791015625e-07,
+    2.980232238769531e-07,
+    2.086162567138672e-07,
+    2.682209014892578e-07
+  ],
+  "reconstruction_tolerance": 1e-06,
+  "remote_local_metric_max_abs_difference": 2.7755575615628914e-17,
+  "metric_tolerance": 1e-10,
+  "independent_numpy_metric_max_abs_difference": 1.1102230246251565e-16,
+  "independent_numpy_metrics": [
+    {
+      "condition_id": "D08_100nM",
+      "drug": "UNC0379",
+      "dose_um": 0.1,
+      "model_r": 0.12369256764403248,
+      "baseline_r": 0.08986760674766035,
+      "model_rmse": 0.05640651946983401,
+      "baseline_rmse": 0.05608279985937428
+    },
+    {
+      "condition_id": "D08_10000nM",
+      "drug": "UNC0379",
+      "dose_um": 10.0,
+      "model_r": 0.15760927635476293,
+      "baseline_r": 0.15898783782842324,
+      "model_rmse": 0.0646210505609889,
+      "baseline_rmse": 0.06436748402666365
+    },
+    {
+      "condition_id": "D09_100nM",
+      "drug": "Sirtinol",
+      "dose_um": 0.1,
+      "model_r": 0.05999128855688759,
+      "baseline_r": 0.06058787679496755,
+      "model_rmse": 0.05702706240194503,
+      "baseline_rmse": 0.05517015172796228
+    },
+    {
+      "condition_id": "D09_10000nM",
+      "drug": "Sirtinol",
+      "dose_um": 10.0,
+      "model_r": 0.045111604195435646,
+      "baseline_r": 0.03696453289239766,
+      "model_rmse": 0.056149162574349626,
+      "baseline_rmse": 0.055579623416166214
+    }
+  ],
+  "source_and_cached_range_hashes_match": true,
+  "raw_response_sha256": "c9286d5dc4e9ad5984c5553c35ebefd3f366e8a89d79c30603ea64b116a236f8",
+  "prediction_sha256": "0e8a61b28130999f118e67581dfc5f794481f6d96606c41e3f71186eec224e34",
+  "decoder_sha256": {
+    "config.json": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+    "model.safetensors": "ee744bc76720881152a96589cf89534bb09563c1ce48a9dc6b66e046dbf50397"
+  },
+  "interpretation": "Numerical execution and descriptive measured accuracy verified; no independent OOD or statistical superiority established"
+}

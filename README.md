@@ -6,6 +6,8 @@ Reproducible evaluation of chemical-response predictions, with explicit checkpoi
 
 ## Research question
 
+**Follow-up completed:** two plate-matched rep2 control-sampling arms were evaluated with the frozen training prior. Pearson r was 0.0966 / 0.0866 (CellGemma / mean shift) with 30 controls and 0.0490 / 0.0430 with 240 controls. RMSE was worse for CellGemma in both arms; two of four generations in each arm reached the token cap. These are dependent, two-compound sensitivity results. See [full follow-up results and diagnostics](docs/REPLICATE_ROBUSTNESS_RESULTS.md), including sign conflicts and a post-hoc measurement-concordance check. CPU-only scoring fixtures for all three protocols are included and checked in CI.
+
 > Where does CellGemma retain an advantage over a mean-shift baseline for chemically unfamiliar interventions, and are pathway responses preserved when gene-level prediction deteriorates?
 
 This question does not assume a favorable answer. Structural similarity is computed against the **evaluation study's training compounds**; it is not a reconstruction of CellGemma's full training corpus. Checkpoint exposure is recorded separately as seen/unseen/unknown with evidence notes.

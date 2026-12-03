@@ -32,6 +32,8 @@ def export(output):
                  'report.html','report.md','independent-verification.json','execution-provenance.json',
                  'measured_accuracy.png','measured_accuracy.svg']:
         shutil.copyfile(verified/name,output/name)
+    if (verified/'full-source-supplement.json').exists():
+        shutil.copyfile(verified/'full-source-supplement.json',output/'full-source-supplement.json')
     (output/'ATTRIBUTION.md').write_text('''# Data and attribution
 
 This is a small transformed subset of public **cell-line** data, not private study or patient data.

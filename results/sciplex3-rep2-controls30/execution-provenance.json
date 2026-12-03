@@ -1,0 +1,49 @@
+{
+  "pinned_version": 1,
+  "status": {
+    "ref": "leegiy/cellgemma-rep2-plate-controls30-bf16/1",
+    "status": "KernelWorkerStatus.COMPLETE",
+    "failure_message": ""
+  },
+  "source_info": {
+    "ref": "leegiy/cellgemma-rep2-plate-controls30-bf16",
+    "requested_version": 1,
+    "current_version_number": 1,
+    "last_run_time": "2026-11-30 15:04:10.359000",
+    "machine_shape": "NvidiaTeslaT4",
+    "is_private": true,
+    "executable_cells_identical": true,
+    "remote_code_cell_sha256": [
+      "145144e6602c888c8ea99987089785bf50bb9a13f79567e72fa2e1999fbd341b",
+      "53681d84a04187e97f23762acfac7766be8a1631e651c1a79e655eb1921de87e",
+      "b40369aa7f1f0f528d0b5b25f8d6cff1ffe94338ed09cac76814b15ef159c3ec",
+      "152da73104ad8ebc28b6d070a009d106c19f7db7d9fb8a5074cb96495527f222",
+      "7fd5ba79c577d0ee88d09262aacd68a5d066b1f27e14002ef3f8035c5f18244c",
+      "3ffd5ed417b954076d793e88b5f7446d2056e7dd4b14b2d2fc6b0a6f6bbd7e47",
+      "a2ef934664fbe5ed0bf1590c6460c231aaf0db7b66fc662c42f2a1f184a799ac"
+    ]
+  },
+  "receipt": {
+    "ref": "leegiy/cellgemma-rep2-plate-controls30-bf16",
+    "url": "https://www.kaggle.com/code/leegiy/cellgemma-rep2-plate-controls30-bf16",
+    "version_number": 1,
+    "error": "",
+    "is_private": true,
+    "enable_gpu": true,
+    "enable_internet": true
+  },
+  "runtime_environment": {
+    "python": "3.13.16",
+    "platform": "Linux",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.16.3",
+      "rdkit": "2026.9.3",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.25.1",
+      "accelerate": "1.16.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "timestamp_note": "API server last_run_time is retained verbatim; no experiment chronology or independence claim relies on it."
+}
