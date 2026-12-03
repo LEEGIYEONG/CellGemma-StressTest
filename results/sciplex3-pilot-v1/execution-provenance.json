@@ -1,0 +1,38 @@
+{
+  "initial_submission_receipt": {
+    "ref": "leegiy/cellgemma-sciplex3-measured-bf16-pilot",
+    "url": "https://www.kaggle.com/code/leegiy/cellgemma-sciplex3-measured-bf16-pilot",
+    "version_number": 1,
+    "error": "",
+    "is_private": true,
+    "enable_gpu": true,
+    "enable_internet": true
+  },
+  "observed_remote_metadata": {
+    "ref": "leegiy/cellgemma-sciplex3-measured-bf16-pilot",
+    "current_version_number": 4,
+    "last_run_time": "2026-11-30 13:59:08.768000",
+    "machine_shape": "NvidiaTeslaT4",
+    "is_private": true,
+    "executable_cells_identical": true,
+    "remote_code_cell_sha256": [
+      "145144e6602c888c8ea99987089785bf50bb9a13f79567e72fa2e1999fbd341b",
+      "a01ee5398d2cfb26f030bb56a817f17b7807c0d50c1753473c6b11de51d611a5",
+      "9ff9c0061b3574b646067e6766dd1cbf39f8c5a0660fb9e5a7e7bbdc5e176166",
+      "152da73104ad8ebc28b6d070a009d106c19f7db7d9fb8a5074cb96495527f222",
+      "7fd5ba79c577d0ee88d09262aacd68a5d066b1f27e14002ef3f8035c5f18244c",
+      "3ffd5ed417b954076d793e88b5f7446d2056e7dd4b14b2d2fc6b0a6f6bbd7e47",
+      "a2ef934664fbe5ed0bf1590c6460c231aaf0db7b66fc662c42f2a1f184a799ac"
+    ]
+  },
+  "pinned_output_version": 4,
+  "pinned_status": "COMPLETE",
+  "pinned_latest_output_hashes_equal": {
+    "measured-pilot/predictions.npz": true,
+    "measured-pilot/responses.jsonl": true,
+    "measured-evaluation/summary.json": true
+  },
+  "ui_script_version_id": 377610849,
+  "ui_run_seconds": 434.0,
+  "metadata_timestamp_note": "Server last_run_time is retained verbatim and is not used to date this experiment."
+}

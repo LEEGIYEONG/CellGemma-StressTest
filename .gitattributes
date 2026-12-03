@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve exact bytes of hash-verified scientific artifacts on all platforms.
+results/** -text whitespace=cr-at-eol
