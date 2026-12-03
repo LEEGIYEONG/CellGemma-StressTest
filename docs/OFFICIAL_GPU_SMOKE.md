@@ -24,7 +24,7 @@ The drug prompt follows the official Panobinostat 0.5 uM example. These are exte
 7. Preserve the prompt and raw residual sequence before attempting numerical reconstruction.
 8. Reconstruct with the released Tahoe decoder and preserve control, mean-reference, predicted expression and predicted change in the processed expression space.
 
-The original project's native-only preflight remains a conservative route for measured-study work. This separate route was added after the user requested the official BF16 dtype on Kaggle and the actual T4 allocation was inspected. It does not silently change dtype, nor does operation-level success guarantee the entire model will run.
+The original project's native-only preflight remains a conservative route for measured-study work. This separate route tests the official BF16 dtype on an inspected Kaggle T4 allocation. It does not silently change dtype, nor does operation-level success guarantee the entire model will run.
 
 ## Outputs and interpretation
 

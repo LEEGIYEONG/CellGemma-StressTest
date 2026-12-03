@@ -11,13 +11,10 @@ import zipfile
 
 def package(root: Path, output: Path) -> list[str]:
     root = root.resolve()
-    candidates = [root / name for name in ("README.md", "LICENSE", "pyproject.toml", ".gitignore", ".gitattributes",
-                                           "AGENTS.md", "agent.md", "skill.md")]
+    candidates = [root / name for name in ("README.md", "LICENSE", "pyproject.toml", ".gitignore", ".gitattributes")]
     for folder, pattern in (("src", "*.py"), ("tests", "*.py"), ("scripts", "*.py"),
                             ("docs", "*.md"), ("notebooks", "*.ipynb"), (".github", "*.yml")):
         candidates.extend((root / folder).rglob(pattern))
-    candidates.extend((root / ".agents" / "skills").rglob("SKILL.md"))
-    candidates.extend((root / ".agents" / "skills").rglob("openai.yaml"))
     files = sorted({path for path in candidates if path.is_file()}, key=lambda path: path.as_posix())
     manifest = {}
     for path in files:

@@ -11,6 +11,11 @@ github_repo.txt
 *.key
 
 # Python and local tooling
+.agents/
+.codex/
+AGENTS.md
+agent.md
+skill.md
 __pycache__/
 *.py[cod]
 .pytest_cache/

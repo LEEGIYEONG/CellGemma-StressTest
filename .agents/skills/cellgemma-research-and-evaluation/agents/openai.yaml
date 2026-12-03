@@ -1,6 +1,0 @@
-interface:
-  display_name: "CellGemma Research and Evaluation"
-  short_description: "Evaluate CellGemma predictions and biological evidence"
-  default_prompt: "Use $cellgemma-research-and-evaluation to assess this CellGemma task and design a biologically defensible workflow."
-policy:
-  allow_implicit_invocation: true

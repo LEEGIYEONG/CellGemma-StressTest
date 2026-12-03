@@ -2,7 +2,7 @@
 
 ## Accepted direction
 
-On December 3, 2026, the user selected CellGemma-StressTest and accepted the scientific corrections discussed in the project comparison. The first question is chemical-response generalization and failure characterization. Kaggle BF16 inference was added as the intended remote execution companion. MCP and sequential treatment remain possible later work, not current implementation goals.
+Evaluate chemical-response generalization and characterize failures against a train-only mean-shift baseline. Kaggle BF16 inference supplies the remote execution path. MCP integration and sequential-treatment modeling are outside the current scope.
 
 ## Analysis decisions implemented in v0.1
 
@@ -41,4 +41,4 @@ The adapter follows the official global-mean inference format with the supplied 
 - [Technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)
 - [PROGENy original study](https://www.nature.com/articles/s41467-017-02391-6)
 
-The detailed research dossier in root `skill.md` preserves the December 3 snapshot. See `docs/VALIDATION.md` for actual local execution records and outstanding verification gaps.
+See [VALIDATION.md](VALIDATION.md) for execution records and outstanding verification gaps.
