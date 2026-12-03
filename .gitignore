@@ -1,0 +1,35 @@
+# Credentials are local inputs, never project artifacts.
+HF_token.txt
+kaggle_api_key.txt
+github_repo.txt
+*_token.txt
+*_api_key.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Large/private data and reproducible run artifacts
+data/
+models/
+runs/
+.cache/
+*.safetensors
+*.h5ad
+*.parquet
+
+# Local reference image
+mcp.png

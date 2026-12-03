@@ -1,0 +1,120 @@
+{
+  "completed": 4,
+  "generations": [
+    {
+      "condition_id": "D08_100nM",
+      "sample_id": "D08_100nM_control",
+      "n_generated_tokens": 239,
+      "truncated": false,
+      "generation_seconds": 41.096962631,
+      "duplicate_audit": {
+        "n_response_entries": 119,
+        "n_known_entries": 115,
+        "n_unique_known_genes": 113,
+        "repeated_gene_occurrences": 2,
+        "same_sign_repeat_occurrences": 2,
+        "conflicting_genes": [],
+        "repeated_gene_counts": {
+          "VSTM2A": 2,
+          "AFDN": 2
+        },
+        "duplicate_policy": "official-last",
+        "policy_note": "Preserve repeated entries and directional ranks/counts; last decoded residual wins per gene. No duplicate summation."
+      },
+      "n_discarded_tokens": 4
+    },
+    {
+      "condition_id": "D08_10000nM",
+      "sample_id": "D08_10000nM_control",
+      "n_generated_tokens": 385,
+      "truncated": false,
+      "generation_seconds": 58.99312636799999,
+      "duplicate_audit": {
+        "n_response_entries": 192,
+        "n_known_entries": 190,
+        "n_unique_known_genes": 180,
+        "repeated_gene_occurrences": 10,
+        "same_sign_repeat_occurrences": 10,
+        "conflicting_genes": [],
+        "repeated_gene_counts": {
+          "LIN7A": 2,
+          "VSTM2A": 2,
+          "AFDN": 2,
+          "MOK": 2,
+          "PPA2": 2,
+          "TCF7L2": 2,
+          "ARID1A": 2,
+          "TNS4": 2,
+          "REM1": 2,
+          "BTBD16": 2
+        },
+        "duplicate_policy": "official-last",
+        "policy_note": "Preserve repeated entries and directional ranks/counts; last decoded residual wins per gene. No duplicate summation."
+      },
+      "n_discarded_tokens": 2
+    },
+    {
+      "condition_id": "D09_100nM",
+      "sample_id": "D09_100nM_control",
+      "n_generated_tokens": 755,
+      "truncated": false,
+      "generation_seconds": 108.64934366099999,
+      "duplicate_audit": {
+        "n_response_entries": 377,
+        "n_known_entries": 372,
+        "n_unique_known_genes": 351,
+        "repeated_gene_occurrences": 21,
+        "same_sign_repeat_occurrences": 21,
+        "conflicting_genes": [],
+        "repeated_gene_counts": {
+          "AFDN": 2,
+          "BEST1": 2,
+          "SMC5": 2,
+          "MOK": 2,
+          "GRIN3A": 2,
+          "TLX2": 2,
+          "ARID1A": 2,
+          "USP5": 2,
+          "STOML1": 2,
+          "VSTM2A": 2,
+          "NOX3": 2,
+          "SULT1C3": 3,
+          "CFAP52": 2,
+          "AKAP10": 2,
+          "PPP4C": 2,
+          "FTSJ1": 2,
+          "MTMR10": 2,
+          "C9ORF40": 2,
+          "MTMR1": 2,
+          "FAM149A": 2
+        },
+        "duplicate_policy": "official-last",
+        "policy_note": "Preserve repeated entries and directional ranks/counts; last decoded residual wins per gene. No duplicate summation."
+      },
+      "n_discarded_tokens": 5
+    },
+    {
+      "condition_id": "D09_10000nM",
+      "sample_id": "D09_10000nM_control",
+      "n_generated_tokens": 241,
+      "truncated": false,
+      "generation_seconds": 42.375550474999955,
+      "duplicate_audit": {
+        "n_response_entries": 120,
+        "n_known_entries": 118,
+        "n_unique_known_genes": 115,
+        "repeated_gene_occurrences": 3,
+        "same_sign_repeat_occurrences": 3,
+        "conflicting_genes": [],
+        "repeated_gene_counts": {
+          "ARID1A": 2,
+          "AFDN": 2,
+          "STOML1": 2
+        },
+        "duplicate_policy": "official-last",
+        "policy_note": "Preserve repeated entries and directional ranks/counts; last decoded residual wins per gene. No duplicate summation."
+      },
+      "n_discarded_tokens": 2
+    }
+  ]
+}

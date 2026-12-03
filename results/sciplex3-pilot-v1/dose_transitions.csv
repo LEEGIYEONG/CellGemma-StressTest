@@ -1,0 +1,3 @@
+compound_id,context,time_h,from_dose_um,to_dose_um,model_pathway_spearman,model_pathway_direction_match,model_pathway_rmse,model_n_direction_pathways,baseline_pathway_spearman,baseline_pathway_direction_match,baseline_pathway_rmse,baseline_n_direction_pathways
+D08,A549,24.0,0.1,10.0,0.017759164837985165,0.18848167539267016,0.013009817740290091,382,,0.0,0.01303437716269144,382
+D09,A549,24.0,0.1,10.0,-0.07505312292137545,0.2513089005235602,0.013296523981458395,382,,0.0,0.01300533852201754,382
