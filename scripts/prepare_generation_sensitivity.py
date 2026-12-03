@@ -29,8 +29,9 @@ def prepare():
     folder=ROOT/'runs/kaggle-generation-sensitivity-v1'
     notebook=build(bundle,folder);n=nbformat.read(notebook,as_version=4)
     n.cells[0].source='# CellGemma generation length and seed sensitivity\n\nFrozen 4-condition × 3-seed grid. Coupled2048/4096/8192 token prefixes. Unknown checkpoint exposure; exploratory computational sensitivity only.'
-    pip=next(c for c in n.cells if c.cell_type=='code' and 'pip' in c.source)
+    pip=next(c for c in n.cells if c.cell_type=='code' and 'subprocess.check_call' in c.source)
     pip.source=pip.source.replace("'transformers>=5.25,<6','accelerate>=1','safetensors>=0.4','huggingface_hub>=0.33','rdkit'", "'transformers==5.25.1','accelerate==1.16.0','safetensors==0.8.0','huggingface_hub>=0.33','rdkit==2026.9.3'")
+    if "'transformers==5.25.1'" not in pip.source:raise ValueError('Numerical stack pin was not applied')
     idx=next(i for i,c in enumerate(n.cells) if c.cell_type=='code' and 'PREDICTIONS=run_measured_pilot' in c.source)
     literal=repr(json.dumps(plan,sort_keys=True))
     n.cells[idx].source=f'''import json,hashlib,shutil,traceback
