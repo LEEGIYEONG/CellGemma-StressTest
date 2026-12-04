@@ -1,0 +1,16 @@
+{
+  "ref": "leegiy/cellgemma-generation-sensitivity",
+  "requested_version": 2,
+  "current_version_number": 2,
+  "last_run_time": "2026-12-01 03:52:55.523000",
+  "machine_shape": "NvidiaTeslaT4",
+  "is_private": true,
+  "executable_cells_identical": true,
+  "remote_code_cell_sha256": [
+    "145144e6602c888c8ea99987089785bf50bb9a13f79567e72fa2e1999fbd341b",
+    "e62c96d84696f9dd82fd3653ec6a4c351166f0bec88f606a10b70c69731b0321",
+    "9dd78e348ab1540fa22f1d6060508d9ca425f2247df724980723b59f50acc242",
+    "e6746ebe234935dd9933a7e7576758a63c59758a6db9eb7e1245ddd6f3ddc3a6",
+    "472702f211c97ae2ebecb01c61398ddcf75f11da04c20aebd74eb5abc550ac26"
+  ]
+}

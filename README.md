@@ -30,6 +30,8 @@ There are only **two test compounds**. The rep2 arms share treated cells and nes
 
 Read the [first pilot](docs/MEASURED_PILOT_RESULTS.md), [replicate/control follow-up](docs/REPLICATE_ROBUSTNESS_RESULTS.md), or [raw tables and figure](results/sciplex3-robustness/). The [post-hoc assay check](results/sciplex3-assay-quality/) separately examines measured-versus-measured agreement; it is not a model accuracy score or experimental ceiling.
 
+**Generation sensitivity follow-up:** the fixed four-condition × three-seed grid is now verified at2,048/4,096/8,192-token prefix budgets. RMSE remained worse than mean shift in all nine seed/budget comparisons;4/12 trajectories still reached the8,192-token cap. See [the full results](docs/GENERATION_SENSITIVITY_RESULTS.md) and [raw token/prediction archive](results/sciplex3-generation-sensitivity/). Complete-generation performance remains unresolved for the censored cases.
+
 ## Try it without a GPU
 
 ```bash
@@ -108,7 +110,7 @@ The local adapter expects a downloaded checkpoint, an assay-compatible Expressio
 
 ## Current limits and next steps
 
-This project does not reproduce the paper's full 32-setting benchmark, estimate Normalized Recovery, infer toxicity from RNA, or validate sequential treatment. The next priorities are a fixed generation-length/seed sensitivity study, more independently treated compounds and wells, and a checkpoint-exposure audit before stronger generalization claims.
+This project does not reproduce the paper's full 32-setting benchmark, estimate Normalized Recovery, infer toxicity from RNA, or validate sequential treatment. Following the completed budget/seed study, priorities are resolving the remaining censored generations under a separate protocol, more independently treated compounds and wells, and a checkpoint-exposure audit before stronger generalization claims.
 
 Issues and contributions are welcome, especially reproducible failure cases and assay compatibility checks. Include the input schema, preprocessing, checkpoint/decoder revisions and expected behavior. Run the checks locally with `python -m pytest -q`.
 
