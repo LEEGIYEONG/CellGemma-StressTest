@@ -1,0 +1,9 @@
+{
+  "n_favorable_rmse_seeds": 0,
+  "n_seeds": 3,
+  "long_budget": 8192,
+  "long_budget_terminated": 8,
+  "long_budget_trajectories": 12,
+  "scope": "Descriptive fixed four-condition sensitivity; two compounds; unknown checkpoint exposure",
+  "complete_generation_claim_allowed": false
+}

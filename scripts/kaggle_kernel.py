@@ -37,6 +37,8 @@ def main():
     parser.add_argument("--title", default="CellGemma StressTest BF16 Companion")
     parser.add_argument("--gpu", action="store_true")
     parser.add_argument("--internet", action="store_true")
+    parser.add_argument("--run-timeout", type=int, default=1200,
+                        help="Kaggle execution time limit in seconds, not an HTTP timeout")
     parser.add_argument("--version", type=int, help="Pin read operations to one Kaggle execution version")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
@@ -88,11 +90,14 @@ def main():
                         "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
             metadata_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
             # A push runs the selected notebook. GPU/Internet changes are explicit flags.
-            response = api.kernels_push(str(args.folder), timeout=1200)
+            if not 60 <= args.run_timeout <= 43200:
+                raise ValueError('Execution timeout must be between60 and43200 seconds')
+            response = api.kernels_push(str(args.folder), timeout=str(args.run_timeout))
             result = {"ref": metadata["id"], "url": getattr(response, "url", None),
                       "version_number": getattr(response, "version_number", None),
                       "error": getattr(response, "error", None), "is_private": True,
-                      "enable_gpu": args.gpu, "enable_internet": args.internet}
+                      "enable_gpu": args.gpu, "enable_internet": args.internet,
+                      "execution_timeout_seconds":args.run_timeout}
             receipt_path.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
             print(json.dumps(result))
         elif args.action == "quota":
@@ -153,7 +158,7 @@ def main():
             while True:
                 _, next_token = api.kernels_output(
                     requested_ref(metadata), path=str(destination), force=False, quiet=True,
-                    file_pattern=r"((summary|bf16_probe|input_provenance|loaded_model|generation|duplicate_audit)\.json|responses\.jsonl|response\.txt|predictions(\.metadata\.json|\.npz)|official_prediction\.npz|report\.(html|md)|artifacts\.zip|\.log)$",
+                    file_pattern=r"((summary|bf16_probe|input_provenance|loaded_model|generation|duplicate_audit|runtime|plan|completion|diagnostics)\.json|trajectories\.jsonl|prefix-\d+\.(npz|json)|responses\.jsonl|response\.txt|predictions(\.metadata\.json|\.npz)|official_prediction\.npz|report\.(html|md)|artifacts\.zip|\.log)$",
                     page_token=page_token, page_size=100)
                 if not next_token:
                     break
